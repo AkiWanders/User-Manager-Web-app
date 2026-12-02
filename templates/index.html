@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+</head>
+<body>
+    <h1>User Management App</h1>
+    <a href="/add">Add a user</a>
+    <p>{{ message }}</p>
+    <ul>
+        {% for id, name, phone, email in users %}
+            <li>{{ id }} - {{ name }} - {{ phone }} - {{ email }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
