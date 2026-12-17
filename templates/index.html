@@ -9,7 +9,12 @@
     <p>{{ message }}</p>
     <ul>
         {% for id, name, phone, email in users %}
-            <li>{{ id }} - {{ name }} - {{ phone }} - {{ email }}</li>
+        <li>
+            {{ id }} - {{ name }} - {{ phone }} - {{ email }}
+            <form method="post" action="/delete/{{ id }}" style="display:inline">
+                <button type="submit">Delete</button>
+            </form>
+        </li>
         {% endfor %}
     </ul>
 </body>

@@ -36,7 +36,7 @@ class UserDatabase:
         return self.c.fetchone()
 
     def get_all_users(self):
-        self.c.execute("SELECT id, name, phone_number, email FROM users ORDER BY id")
+        self.c.execute("SELECT id, name, phone_number, email FROM users ORDER BY CAST(id AS INTEGER)")
         return self.c.fetchall()
 
     def update_user(self, user_id, name, phone_number, email):
